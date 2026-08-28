@@ -1,0 +1,6 @@
+@Zymmer_HostAddress = http://localhost:5237
+
+GET {{Zymmer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
